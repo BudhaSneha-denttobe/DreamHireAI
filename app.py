@@ -8,16 +8,21 @@ import os
 load_dotenv()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 
+st.set_page_config(page_title="Company-Targeted Resume Analyzer", layout="centered")
+
+st.title("🎯 Company-Targeted Resume Analyzer (RAG)")
+
+if not GROQ_API_KEY:
+    st.error(
+        "GROQ_API_KEY is missing. Add it to your `.env` locally or set it as a Streamlit Cloud secret."
+    )
+    st.stop()
+
 llm = ChatGroq(
     groq_api_key=GROQ_API_KEY,
     model_name="llama-3.1-8b-instant",
     temperature=0.3
 )
-
-
-st.set_page_config(page_title="Company-Targeted Resume Analyzer", layout="centered")
-
-st.title("🎯 Company-Targeted Resume Analyzer (RAG)")
 
 # ---------------- SESSION STATE ----------------
 if "messages" not in st.session_state:
