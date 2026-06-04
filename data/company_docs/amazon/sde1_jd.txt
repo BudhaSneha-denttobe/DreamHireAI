@@ -1,0 +1,2 @@
+Amazon looks for strong DSA, system design basics, AWS, leadership principles,
+scalable backend services, ownership, and customer obsession.

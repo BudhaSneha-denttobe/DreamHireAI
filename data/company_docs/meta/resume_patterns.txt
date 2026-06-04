@@ -1,0 +1,1 @@
+Strong DSA & algorithms, System Design for large-scale systems, Distributed systems & real-time services, Cloud platforms (AWS/GCP/Azure), Backend & full-stack development, Product sense & user-centric thinking, Ownership, Collaboration & cross-team communication, Innovation and scalability focus

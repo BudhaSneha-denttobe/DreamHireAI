@@ -1,0 +1,7 @@
+Requirements:
+- Advanced knowledge of DSA and design patterns
+- Hands-on experience with large-scale system design
+- Expertise in distributed systems and backend development
+- Familiarity with cloud infrastructure and real-time services
+- Product sense and ability to make user-focused decisions
+- Leadership skills and ability to mentor juniors

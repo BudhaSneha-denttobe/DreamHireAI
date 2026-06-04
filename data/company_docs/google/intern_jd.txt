@@ -1,0 +1,7 @@
+- Strong DSA and algorithms
+- System Design for reliable, scalable systems
+- GCP and cloud computing
+- Distributed systems & high-performance backend services
+- Ownership and end-to-end project execution
+- Collaboration & cross-functional communication
+- Innovation, creativity, and impact-driven mindset

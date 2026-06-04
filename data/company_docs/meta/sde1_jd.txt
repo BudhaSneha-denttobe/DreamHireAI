@@ -1,0 +1,7 @@
+Requirements:
+- Proficiency in Data Structures & Algorithms
+- Understanding of system design fundamentals
+- Familiarity with distributed systems
+- Experience with cloud platforms (AWS/GCP/Azure)
+- Problem-solving and debugging skills
+- Strong collaboration and communication abilities
