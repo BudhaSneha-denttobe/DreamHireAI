@@ -12,6 +12,7 @@ Target Company Input: Users specify the company they aim to join (e.g., Amazon, 
 
 RAG-Based Analysis:
 
+<<<<<<< HEAD
 Retrieves examples of successful resumes for the target company from a curated knowledge base.
 
 Uses LLM-powered analysis to identify gaps, keyword mismatches, and formatting improvements.
@@ -38,7 +39,9 @@ ATS-friendly formatting guidance
 
 LLM + RAG-powered intelligent recommendations
 
-Optional multi-company targeting Use Case / Benefits:
+Optional multi-company targeting
+
+Use Case / Benefits:
 
 Job seekers can align their resumes with successful examples at their target company.
 
@@ -53,3 +56,35 @@ Automated LinkedIn profile optimization
 Integration with job portals for real-time skill gap recommendations
 
 Resume scoring dashboard with metrics per company
+
+## Notes
+
+- Do not run with `python app.py`.
+- If you see `missing ScriptRunContext`, it means the app was started outside Streamlit.
+- Ensure `.env` contains `GROQ_API_KEY` if you are using the Groq LLM.
+
+## Deploying to Streamlit Cloud
+
+1. Go to https://share.streamlit.io and sign in with GitHub.
+2. Click **New app**.
+3. Choose your GitHub repo: `BudhaSneha-denttobe/DreamHireAI`.
+4. Set branch to `master` and main file to `app.py`.
+5. Add a secret key in Streamlit Cloud secrets:
+   - `GROQ_API_KEY=your_api_key_value`
+6. Deploy the app.
+
+## Run locally
+
+```powershell
+python -m streamlit run app.py
+```
+
+If the `streamlit` command is not found, use:
+
+```powershell
+python -m streamlit run app.py
+```
+
+## Important
+
+This is a Streamlit app, not a static GitHub Pages site. GitHub Pages cannot run `app.py` or any Python server app.
